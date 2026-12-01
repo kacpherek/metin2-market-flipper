@@ -16,7 +16,7 @@
     "postcss": "^8.5.25",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router-dom": "^7.11.0",
+    "react-router-dom": "^7.18.7",
     "recharts": "^3.9.1",
     "tailwind-merge": "^3.6.0",
     "tailwindcss": "^4.3.2"
